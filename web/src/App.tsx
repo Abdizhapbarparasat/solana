@@ -24,6 +24,7 @@ import {
   withdrawIx,
 } from "./lib/tipjar";
 import DefiPanel from "./Defi";
+import Invoices from "./Invoices";
 import Dashboard from "./Dashboard";
 
 type Status = { kind: "info" | "error"; text: string; sig?: string } | null;
@@ -179,6 +180,8 @@ function TipJarApp() {
           </p>
         </div>
       )}
+
+      <Invoices />
 
       <DefiPanel tipSol={tipSol} onPickSol={setTipSol} />
 

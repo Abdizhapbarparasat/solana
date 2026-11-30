@@ -10,6 +10,7 @@
 | 11 | CPI и composable applications | [docs/week11.md](docs/week11.md) |
 | 12 | Security & Exploit Lab | [docs/week12.md](docs/week12.md) |
 | 13 | RWA, Stablecoins и платежи (stable_pay) | [docs/week13.md](docs/week13.md) |
+| 14 | Capstone Build Week (TipJar & Invoices) | [docs/week14.md](docs/week14.md) |
 
 ## Структура
 
