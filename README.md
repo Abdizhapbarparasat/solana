@@ -11,6 +11,7 @@
 | 12 | Security & Exploit Lab | [docs/week12.md](docs/week12.md) |
 | 13 | RWA, Stablecoins и платежи (stable_pay) | [docs/week13.md](docs/week13.md) |
 | 14 | Capstone Build Week (TipJar & Invoices) | [docs/week14.md](docs/week14.md) |
+| 15 | Solana Demo Day (сценарий и подготовка демо) | [docs/week15.md](docs/week15.md) |
 
 ## Структура
 
